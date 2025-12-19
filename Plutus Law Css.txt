@@ -1,0 +1,299 @@
+.custom-form-container {
+    max-width: 500px;
+    padding: 5px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    font-family: Arial, sans-serif;
+}
+
+.form-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.highlight-text {
+    color: red;
+}
+
+.input-field {
+    width: 100%;
+    padding: 5px;
+   
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #f8f8f8;
+}
+
+.input-field::placeholder {
+    color: #666;
+}
+
+.select-field {
+    width: 100%;
+    padding: 10px;
+   
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #f8f8f8;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #004080;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background: #002d5a;
+}
+
+@media (max-width: 600px) {
+    .custom-form-container {
+        padding: 15px;
+    }
+}
+
+/* CSs for Cards*/
+.card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.5em;
+      color: #333;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 1em;
+      margin: 10px 0;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 15px;
+      color: #007BFF;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+
+.form-label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  display: inline-block;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  border-color: #4CAF50;
+  outline: none;
+}
+
+.wpcf7-form-control .wpcf7-submit .has-spinner .form-submit{
+	width:100%;
+	background-color:red;
+}
+.test-series {
+	padding: 12px;
+    border: 1px solid;
+    border-radius: 10px;
+    background-color: #8EACCD;
+	width: 80%;
+}
+.vc_tta-color-orange.vc_tta-style-modern .vc_tta-tab.vc_active > a {
+    background-color: green !important;
+    color: white !important;
+}
+
+.vc_tta-tabs-list{
+	background-color: #607d8b61;
+    padding: 20px;
+}
+
+.vc_tta-panel-body{
+	border: 1px solid;
+    border-radius: 5px;
+}
+  
+.widget-area.secondary {
+    margin-top: 200px;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    background-color: rgba(205, 220, 57, 0.25); /* Equivalent to #cddc3940 */
+    border-radius: 5px;
+    padding: 10px;
+}
+.wp-block-group.is-layout-flow.wp-block-group-is-layout-flow {
+  border: 1px solid red !important;
+  border-radius: 10px !important;
+  padding: 0px 0px 10px 0px !important;
+}
+
+.post-navigation + .comments-area {
+    border-top: none !important;
+ padding-top: 0em !important;
+}
+
+.postsession{
+
+	border:1px solid;
+	border-radius:5px;
+		padding:10px;
+	box-shadow: rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px, rgba(17, 17, 26, 0.1) 0px 24px 80px;
+}
+
+/*Onload Form */
+.custom-form-lead {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formsection1 {
+  margin: 0;
+  padding: 0;
+  font-size: 10px;
+  font-family: Arial, sans-serif;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="tel"], 
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: -8px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+input[type="submit"] {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: red;
+}
+
+select {
+  cursor: pointer;
+}
+.wpcf7-response-output {
+  background-color: black;
+  color: white;
+  border-radius: 4px;
+  padding: 20px !important;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  margin-top: 15px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.wpcf7-response-output.success {
+  background-color: green;
+  border-color: green;
+}
+
+.wpcf7-response-output.error {
+  background-color: red;
+  border-color: red;
+}
+
+.wpcf7-response-output.warning {
+  background-color: yellow;
+  color: black;
+  border-color: yellow;
+}
+/* Css for admission form*/
+
+.student-form-lead{
+	padding:5px;
+}
+.form-section12{
+	font-size:10px;
+}
+
+.custom-form-lead{
+	background-color: #B17F59
+	
+}
+.wpcf7 input.wpcf7-form-control:not([type=submit])::placeholder,
+.wpcf7 textarea.wpcf7-form-control::placeholder {
+    color: black;
+}
+

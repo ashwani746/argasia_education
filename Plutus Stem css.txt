@@ -1,0 +1,273 @@
+/* Onload Form*/
+.leadform { display:flex;
+	flex-direction:row;
+	font-size:0px;
+}
+
+@media (max-width: 768px) {
+    .formImage img {
+        margin: 0px !important;
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .formImage img {
+        margin: 0px !important;
+    }
+}
+
+
+.formImage img {
+    max-width: 100%;
+   height: 50% !important;
+    margin: 0px 0px 0px -10px;
+display: flex;
+    align-items: center;
+    justify-content: space-between;
+	border:1px solid; border-radius:17px;
+}
+
+.formText {
+    background-color: #d8f0f2;
+    padding: 5px;
+   border-radius:10px;
+    
+}
+
+.formText span {
+    display: block;
+    font-size: 14px;
+}
+
+/* Responsive styles */
+@media (max-width: 764px) {
+    .leadform {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+			
+    }
+
+    .formImage img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .formText {
+        width: 100%;
+        padding:4px;
+    }
+
+    .formText span {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .formText span {
+        font-size: 18px;
+    }
+
+    .formImage img {
+        width: 100%;
+       
+    }
+}
+
+
+/* css for register*/
+
+.tags-for-register {
+	max-height: 400px;  
+  overflow-y: auto;    
+  padding: 10px;
+    background: linear-gradient(90deg, #fdfbfb 0%, #ebedee 100%);
+    border-radius: 8px;
+    box-shadow: rgba(3, 102, 214, 0.3) 0px 0px 0px 3px;
+    padding: 10px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+	
+}
+
+.tags-for-register div {
+    margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 3px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    box-sizing: border-box;
+	
+}
+
+select option.placeholder {
+    color: #0000;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+	border-radius:5px
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: black;
+}
+.tags-for-register div {
+  margin-bottom: 10px;
+}
+	/*Css for register for counseling form  */
+
+	.Counselling-form-container {
+   background-color: #0D1B2A;
+    padding: 10px;
+    border-radius: 5px;
+   box-shadow: rgba(3, 102, 214, 0.3) 0px 0px 0px 3px;
+    text-align: center;
+    margin: 0 auto;
+		width:70%;
+ color:white
+}
+.Counselling-form-container-heading {color:red}
+.Counselling-form-container-heading1 { background-color:white;
+padding:5px; border-radius:10px;}
+
+input[type="text"], 
+input[type="email"], 
+input[type="tel"], 
+select {
+   margin-bottom: 4px;
+    border: 1px solid white;
+    border-radius: 2px;
+    box-sizing: border-box;
+	
+	width:80%;
+}
+
+@media screen and (max-width: 480px) {
+    .Counselling-form-container {
+        font-size: 14px;
+			width:95%;
+    }
+
+	/*Closeed Css for register for counseling form  */
+
+	
+	/* Onload Form*/
+
+	.pum-container.popmake.theme-411.pum-responsive.pum-responsive-small.responsive.size-small.active.custom-position {
+    min-width: 41% !important;
+    max-width: 80% !important;
+    top: 67px !important;
+    left: 93.7504px !important;
+    opacity: 1 !important;
+    display: block !important;
+}
+
+.pum-title, .popmake-title {
+    font-size: 18px !important;
+    margin-top: 15px !important;
+    text-align: center !important;
+}
+.pum-close, .popmake-close {
+   line-height: 11px !important;
+    }
+
+
+@media (max-width: 768px) {
+    .pum-container.popmake.theme-411.pum-responsive.pum-responsive-small.responsive.size-small.active.custom-position {
+        min-width: 80% !important;
+        max-width: 90% !important;
+        left: 10px !important;
+        top: 50px !important;
+    }
+}
+
+/* Onload Form closed*/
+.wpcf7-response-output {
+    background-color: red !important;
+    color: white !important;
+    border-radius: 10px !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    padding: 10px !important;
+    border: none !important;
+}
+
+.wpcf7-response-output.wpcf7-validation-errors {
+    background-color: red !important;
+    color: white !important;
+    border-radius: 10px !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    padding: 10px !important;
+    border: none !important;
+}
+	
+	/*CHATBOT */
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.5) translateX(100%) !important;
+        opacity: 0 !important;
+    }
+    60% {
+        transform: scale(1.1) !important;
+        opacity: 1 !important;
+    }
+    100% {
+        transform: scale(1) translateX(0) !important;
+    }
+}
+
+.chaty-channel-list {
+    z-index: 9999 !important;
+    top: 50% !important;
+    right: 0 !important;
+    width: 90px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    animation: bounceIn 0.8s ease-out !important;
+}
+
+.backcolor {
+    background-color: #354259 !important;
+    padding: 10px !important;
+    margin: 0px 0px 20px 0px !important;
+    border-radius: 10px !important;
+}
+	.sessionpro{
+		background-color:red;
+	}
+	
+.ays_restart_button_p {
+  display: none !important;
+}
+
+
+	
+	
